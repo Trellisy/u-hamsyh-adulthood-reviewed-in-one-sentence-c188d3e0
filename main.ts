@@ -42,3 +42,5 @@ if (REVIEW.includes("\n") || REVIEW.includes("http")) fail("plain single line");
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", REVIEW, "utf8");
+
+// u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0: second in-session edit; entry unchanged, output identical.
